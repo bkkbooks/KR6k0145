@@ -2,12 +2,15 @@ canonical_identifier: bkk:krp/KR6k0145/v1
 canonical_location: https://kanripo.org/bkk/KR6k0145/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 四分律含注戒本疏科
   identifiers:
-    alt_id:
-    - X39n0713
+    krp: KR6k0145
+    cbeta: X39n0713
+    cbeta_old_id: X39n0713
+    authorityid: CA0002793
+    json_key: X0713
   source:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X39/X39n0713.xml
@@ -15,113 +18,59 @@ metadata:
   edition:
     short: bkk
 editions:
-- short: 卍續
-  label: 卍續
-  source_xml_id: wit.orig
-- short: X
+- {short: 卍續, label: 卍續, source_xml_id: wit.orig}
 assets:
   parts:
   - {seq: 0, filename: KR6k0145_000.yaml, hash: 'sha256:9d9a975e60d629e78d76a97b1b517851c06e63ed65245a895aa589eace80abd2'}
-  - {seq: 2, filename: KR6k0145_002.yaml, hash: 'sha256:610fd0494daa51ad2252313aa76b850e85707556736390866a4fa5c8ab5829fa'}
-  - {seq: 3, filename: KR6k0145_003.yaml, hash: 'sha256:fd05469805f6ab9caf51ed2c7cce7a6ca97588fb508ccebfc5b1035a752bc4dd'}
-  - {seq: 4, filename: KR6k0145_004.yaml, hash: 'sha256:27d5250d5819b30231b1ae86010052f73bab6ec605b95f1cc0051d5a4c26426d'}
-  - {seq: 5, filename: KR6k0145_005.yaml, hash: 'sha256:79a83c9705ba1b784bc0e7e323e67566deceedd8733085749611003173d222e2'}
-  - {seq: 6, filename: KR6k0145_006.yaml, hash: 'sha256:45673ef3b2ba519c257e66f5df1bef75a91c826d8457fc67cf49c24e35bd6392'}
-  - {seq: 7, filename: KR6k0145_007.yaml, hash: 'sha256:56b48c78a51fa1a8b9c63aa59bb26aa6bcc596945d595b1c8df3d1ad4ebd968a'}
-  - {seq: 8, filename: KR6k0145_008.yaml, hash: 'sha256:edbe089d2a9c540c205dc7499aa574e9c0562d069df4204e5b53b541cfa8eeb1'}
-  - {seq: 9, filename: KR6k0145_009.yaml, hash: 'sha256:96f321f90364777d0b203346bc5ecce208c1cbc7abd9f0d7fa3e3da4ac34b03f'}
+  - {seq: 2, filename: KR6k0145_002.yaml, hash: 'sha256:9af71c3a3289921c51ef7d7baa2b51d50cfe326b7cbaeb3b278c62472b3d0dd8'}
+  - {seq: 3, filename: KR6k0145_003.yaml, hash: 'sha256:1d2a18a4252f49d66a5f8bc06878fed2b39a9f9f670425a5a836496ac68ce67b'}
+  - {seq: 4, filename: KR6k0145_004.yaml, hash: 'sha256:1b7cfb7f725178967e5b41e22a65315d7721201d1d3d8abb7df599ede7a0a99c'}
+  - {seq: 5, filename: KR6k0145_005.yaml, hash: 'sha256:b180d871a36d49e7b40a5a660719bd55f20b6ed306bc1c319448c45b797eec02'}
+  - {seq: 6, filename: KR6k0145_006.yaml, hash: 'sha256:6e1507a40c6b929c382721369017d2c8bb8d3ab783e7aa0f840219c23fa691f5'}
+  - {seq: 7, filename: KR6k0145_007.yaml, hash: 'sha256:2245b2b9eccddb42edb9c3f221c05f66b3fbf0bff550c85d41ad54c3ce4e4e44'}
+  - {seq: 8, filename: KR6k0145_008.yaml, hash: 'sha256:95a43a40e3bd103f5ca882b66e8ed6a24ad53630aa3d753af17be26d0347e22b'}
+  - {seq: 9, filename: KR6k0145_009.yaml, hash: 'sha256:98e4eb0f08504eee37ae1e254f8fac5c12b65a5bf786e3387f8d81851234dc6b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6k0145_000.markers.yaml, hash: 'sha256:48a16fafd889033cf1e32f85b43dce75e258567466d49a81e602607c51d89611'}
-  - {seq: 2, role: markers, filename: assets/KR6k0145_002.markers.yaml, hash: 'sha256:643c4d36478515e4ec722cd6c4521a91628700a658f7a8bc85a67e811fed1177'}
-  - {seq: 3, role: markers, filename: assets/KR6k0145_003.markers.yaml, hash: 'sha256:d5e21c2f33a273523362f55e5217827589dde6f29491ae27abd14a4d5675f22d'}
-  - {seq: 4, role: markers, filename: assets/KR6k0145_004.markers.yaml, hash: 'sha256:4b021f2d7a8a779ce3313f5d52e10d7a2514b8b3bcf82125d9c9d45fd9643849'}
-  - {seq: 5, role: markers, filename: assets/KR6k0145_005.markers.yaml, hash: 'sha256:5184a91774feb681a6f294e055d73ddcd939bd89a2ed935e2d90fe547f330227'}
-  - {seq: 6, role: markers, filename: assets/KR6k0145_006.markers.yaml, hash: 'sha256:6945232808802fa7ee5071c8817123882b1388907e6451cfd53f730cf4e8cb6d'}
-  - {seq: 7, role: markers, filename: assets/KR6k0145_007.markers.yaml, hash: 'sha256:9559899ca8c95f9418eed3bb8cdd8f90bc604933c49f89a364772b6740819195'}
-  - {seq: 8, role: markers, filename: assets/KR6k0145_008.markers.yaml, hash: 'sha256:ecee4aa74b8d756b7cc82d292eea2989f54c64fb494bee915a27edcfe8fff35f'}
-  - {seq: 9, role: markers, filename: assets/KR6k0145_009.markers.yaml, hash: 'sha256:883a403c984af061a45e697b60f5207d60d2cece4137207def050038a49a0c85'}
+  - {seq: 0, role: markers, filename: assets/KR6k0145_000.markers.yaml, hash: 'sha256:0a3d78508d27e050a156c9781ab0ecd5c46b22848b2acc7079423c7a9f2652d5'}
+  - {seq: 2, role: markers, filename: assets/KR6k0145_002.markers.yaml, hash: 'sha256:c52bb220db86c55b845a65e7d434fa707c4f0992c59d8ff3ec4e1360061c367c'}
+  - {seq: 3, role: markers, filename: assets/KR6k0145_003.markers.yaml, hash: 'sha256:e6172f313296e890354849bd5c1a926ee97677677dedd15ad5b99574ce040343'}
+  - {seq: 4, role: markers, filename: assets/KR6k0145_004.markers.yaml, hash: 'sha256:47b74a4b1d92689e21b4eb97785a7a601999f3a5c840a7a81e599d45f39cb6a8'}
+  - {seq: 5, role: markers, filename: assets/KR6k0145_005.markers.yaml, hash: 'sha256:5dc51e9d2150cb74d25e905fd1de8d75f1276e6602879d94f29973b8669ada6a'}
+  - {seq: 6, role: markers, filename: assets/KR6k0145_006.markers.yaml, hash: 'sha256:1105cd451a46ba1e9d1fa0939faa4307b42d34d67a0ff307f4b2bc245563895f'}
+  - {seq: 7, role: markers, filename: assets/KR6k0145_007.markers.yaml, hash: 'sha256:905eb70b5bd5f0926e3c4000c0d6dbbff5a03200a93268c299230e73b203bbca'}
+  - {seq: 8, role: markers, filename: assets/KR6k0145_008.markers.yaml, hash: 'sha256:a832faa682f79f7f08a5076f329fe0de7b650c1f4f25a34221f2d1ae3b4e10cc'}
+  - {seq: 9, role: markers, filename: assets/KR6k0145_009.markers.yaml, hash: 'sha256:7487c3a73ee5d391b3e0fe9e1b7e58000172f2e508de99f373273246f42a1a7b'}
 table_of_contents:
-- ref:
-    seq: 2
-    marker_id: KR6k0145_X_1a-juan-start
-    span:
-    - body
-    - 0
-    - 3511
+- ref: {seq: 2, marker_id: KR6k0145_X_1a-juan-start, span: [body, 0, 3511]}
   label: 釋四分律含注戒本疏科卷一之上
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6k0145_X_1b-juan-start
-    span:
-    - body
-    - 0
-    - 3629
+- ref: {seq: 3, marker_id: KR6k0145_X_1b-juan-start, span: [body, 0, 3629]}
   label: 釋四分律含注戒本疏科卷一之下
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6k0145_X_2a-juan-start
-    span:
-    - body
-    - 0
-    - 4121
+- ref: {seq: 4, marker_id: KR6k0145_X_2a-juan-start, span: [body, 0, 4121]}
   label: 釋四分律含注戒本疏科卷二之上
   type: juan
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6k0145_X_2b-juan-start
-    span:
-    - body
-    - 0
-    - 3750
+- ref: {seq: 5, marker_id: KR6k0145_X_2b-juan-start, span: [body, 0, 3750]}
   label: 釋四分律含注戒本疏科卷二之下
   type: juan
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6k0145_X_3a-juan-start
-    span:
-    - body
-    - 0
-    - 4271
+- ref: {seq: 6, marker_id: KR6k0145_X_3a-juan-start, span: [body, 0, 4271]}
   label: 釋四分律含注戒本疏科卷三之上
   type: juan
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6k0145_X_3b-juan-start
-    span:
-    - body
-    - 0
-    - 4375
+- ref: {seq: 7, marker_id: KR6k0145_X_3b-juan-start, span: [body, 0, 4375]}
   label: 釋四分律含注戒本疏科卷三之下
   type: juan
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6k0145_X_4a-juan-start
-    span:
-    - body
-    - 0
-    - 4116
+- ref: {seq: 8, marker_id: KR6k0145_X_4a-juan-start, span: [body, 0, 4116]}
   label: 釋四分律含注戒本疏科卷四之上
   type: juan
   level: 1
-- ref:
-    seq: 9
-    marker_id: KR6k0145_X_4b-juan-start
-    span:
-    - body
-    - 0
-    - 3693
+- ref: {seq: 9, marker_id: KR6k0145_X_4b-juan-start, span: [body, 0, 3693]}
   label: 釋四分律含注戒本疏科卷四之下
   type: juan
   level: 1
-hash: sha256:d6a7565e5f5904eeccab9e59f4a7f73a43e1390614e06f09b9d5526e388c0cd4
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+hash: sha256:1efdd9d3b7f4006599816ce4cf7924e38918cdc8e4974b5b366823c1c7bb3c00

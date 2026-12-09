@@ -13,13 +13,6 @@ markers:
   - {type: punctuation, offset: 0, content: '3', id: KR6k0145_X_000-bkkpn6}
   - {type: line-break, offset: 0, content: '', id: KR6k0145_X_000-0590a03, ed: X, 'n': 0590a03}
   - {type: line-break, offset: 0, content: '', id: KR6k0145_X_000-0195a01, ed: R062, 'n': 0195a01}
-  - {type: variant, offset: 1248, length: 1, content: 初, 卍續: 二}
-  - {type: variant, offset: 1857, length: 1, content: 已, 卍續: 巳}
-  - {type: variant, offset: 2399, length: 1, content: 已, 卍續: 巳}
-  - {type: variant, offset: 2977, length: 1, content: 已, 卍續: 巳}
-  - {type: variant, offset: 3114, length: 1, content: 己, 卍續: 巳}
-  - {type: variant, offset: 3119, length: 1, content: 己, 卍續: 巳}
-  - {type: variant, offset: 3571, length: 1, content: 已, 卍續: 巳}
   body: []
   back: []
-hash: sha256:3cba1b539e02386add4bbc898c5e33bebd43f303432af2631b09ec1321c769df
+hash: sha256:6ad50e66ee94f357169a8de5b6768465e19e3b523c4e37b9790d20ead0e34e88
